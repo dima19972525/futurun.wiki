@@ -1,15 +1,15 @@
 # getCountryById
 
-* ## Data Params
+* **Data Params**
 
 `{"api":"getCountryById","data":{"id":integer}}`
 
-* ## Success Response
+* **Success Response**
 
-`{"msg":"OK","data":{"id":integer,"name":string,"code":string}, "success": true}`
+  * `{"msg":"OK","data":{"id":integer,"name":string,"code":string}, "success": true}`
 
-* ## Error Responses
+* **Error Responses**
 
-`{"msg":"There is no country found","data":{}, "success": false}`
-
-.....
+  * `{"msg":"There is no country found","data":{}, "success": false}`
+  * `{"msg":"Technical error","data":{}, "success": false}`
+  * .....
